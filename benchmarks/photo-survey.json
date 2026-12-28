@@ -1,0 +1,70 @@
+{
+  "depth_source": "U-Net",
+  "geometry": {
+    "pair_matches": 523,
+    "essential_inliers": 442,
+    "baseline_m": 0.09794748446775886,
+    "ba_steps": 9,
+    "ba_converged": true,
+    "initial_rmse_px": 0.39695344691438855,
+    "landmarks": 402,
+    "rmse_px": 0.33558140465418274,
+    "median_angle_deg": 2.5965895478562784,
+    "tracks_per_view": [
+      402,
+      255,
+      269,
+      271,
+      402
+    ]
+  },
+  "weights_sha256": "8789d288630fdc20e2e952a12dc573f1f3905586c9f689b8e8893b4a188b31f5",
+  "depth": {
+    "scales": [
+      0.6045377872675157,
+      0.6183967679318825,
+      0.6222601671584888,
+      0.6465685467974401,
+      0.6102921578095717
+    ],
+    "photometric_fraction": 0.6408046875,
+    "supported_fraction": 0.9236067708333333
+  },
+  "cloud": {
+    "points": 60275,
+    "multi_view_voxels": 23388,
+    "by_label": {
+      "Wand": 37086,
+      "Boden": 5352,
+      "Decke": 243,
+      "Tür": 14,
+      "Fenster": 7151,
+      "Möbel": 10429
+    }
+  },
+  "archive_sha256": "4f161ba04d81cbe628fc69dac20552749f1b255b0090fe51c766e5d02355937b",
+  "views": 5,
+  "resolution": [
+    320,
+    240
+  ],
+  "center_discrepancy_m": [
+    0.0,
+    0.0002220668058810834,
+    0.00024184578604315976,
+    0.0007006765193930445,
+    0.0008258986714807901
+  ],
+  "mono": {
+    "abs_rel": 1.0035216859397955,
+    "rmse_m": 1.7365599020449989,
+    "depth_pixels": 335174,
+    "ignored_depth": 48826
+  },
+  "refined": {
+    "abs_rel": 0.19976158183741136,
+    "rmse_m": 0.43696574673644223,
+    "depth_pixels": 335174,
+    "ignored_depth": 48826
+  }
+}

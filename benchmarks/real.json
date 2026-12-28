@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/isl-org/open3d_downloads/releases/download/20220301-data/SampleRedwoodRGBDImages.zip",
+  "archive_sha256": "4f161ba04d81cbe628fc69dac20552749f1b255b0090fe51c766e5d02355937b",
+  "weights_sha256": "8789d288630fdc20e2e952a12dc573f1f3905586c9f689b8e8893b4a188b31f5",
+  "views": 5,
+  "scale_alignment": false,
+  "resolution": [
+    640,
+    480
+  ],
+  "raw": {
+    "abs_rel": 1.013178802866611,
+    "rmse_m": 1.7532542592682903,
+    "depth_pixels": 1340711,
+    "ignored_depth": 195289
+  },
+  "indoor": {
+    "abs_rel": 0.3168663485642777,
+    "rmse_m": 0.5920154039963813,
+    "depth_pixels": 1340711,
+    "ignored_depth": 195289
+  },
+  "indoor_revision": "8078d68a9c75a972131914f6afd0c1723be0da7f"
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Raumspur 3D · Aufnahmebericht</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header><div class="top">
+<div class="logo"><svg width="35" height="35" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 9 17 2 31 9V25L17 32 3 25Z M3 9 17 16 31 9M17 16V32" fill="none" stroke="#f9aa67" stroke-width="2"/><path d="M8 13v9l6 3M26 13v9l-6 3" fill="none" stroke="white" stroke-width="2"/></svg>Raumspur <span>3D</span></div>
+<span class="private">Lokaler Bericht</span>
+<button id="json">Messdaten ↓</button><button id="ply">3D-Ansicht als PLY ↓</button>
+</div></header>
+<main>
+<div class="title"><div><div class="kicker" id="series"></div><h1 id="heading">Raummodell</h1></div>
+<nav id="modes" aria-label="Ansicht"><button data-mode="scene">3D-Modell</button><button data-mode="rgb">Foto</button><button data-mode="mask">Klassen</button><button data-mode="depth">Tiefe</button></nav>
+</div>
+<div class="layout">
+<article>
+<div class="stage">
+<canvas id="canvas" tabindex="0" aria-label="Interaktive Raumansicht. Pfeiltasten zum Drehen, Plus und Minus zum Zoomen."></canvas>
+<div class="overlay"><span id="cap"></span><div id="actions"><button id="palette">Fotofarben</button><button id="cams">Kameras</button><button id="reset" title="Ausgangslage">Zurücksetzen</button></div></div>
+<div id="scale" hidden><span>0 m</span><i></i><span id="high"></span></div>
+<div id="hint"></div>
+</div>
+<div class="ribbon"><div class="kicker">Aufnahmen</div><div id="strip"></div><button id="measure">Abstand schätzen</button></div>
+</article>
+<aside>
+<div id="crop"><img alt="Ausgewählte Aufnahme" id="thumb"><button id="peek">Foto öffnen ↗</button></div>
+<div class="row"><h2>Raumklassen</h2><button id="all">Alle zeigen</button></div>
+<div id="classes"></div>
+<div id="legend"></div>
+<div id="reading" aria-live="polite"></div>
+</aside>
+</div>
+<div class="facts" id="facts"></div>
+<details id="more"><summary>Wie genau ist diese Rekonstruktion?</summary><div id="explain"></div></details>
+<footer><span>Raumspur 3D</span><span>Lokale Daten · Maße sind Schätzwerte</span></footer>
+</main>
+<script type="application/json" id="payload">/*DATA*/</script>
+<script>/*APP*/</script>
+</body></html>

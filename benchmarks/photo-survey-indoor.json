@@ -1,0 +1,71 @@
+{
+  "depth_source": "Depth Anything V2 Metric Indoor Small",
+  "geometry": {
+    "pair_matches": 523,
+    "essential_inliers": 442,
+    "baseline_m": 0.09794748446775886,
+    "ba_steps": 9,
+    "ba_converged": true,
+    "initial_rmse_px": 0.39695344691438855,
+    "landmarks": 402,
+    "rmse_px": 0.33558140465418274,
+    "median_angle_deg": 2.5965895478562784,
+    "tracks_per_view": [
+      402,
+      255,
+      269,
+      271,
+      402
+    ]
+  },
+  "weights_sha256": "8789d288630fdc20e2e952a12dc573f1f3905586c9f689b8e8893b4a188b31f5",
+  "depth": {
+    "scales": [
+      0.766830770611541,
+      1.052758877126338,
+      0.8273434233765088,
+      1.0885375825918517,
+      0.7819104335956057
+    ],
+    "photometric_fraction": 0.6412473958333333,
+    "supported_fraction": 0.922421875
+  },
+  "cloud": {
+    "points": 53690,
+    "multi_view_voxels": 12076,
+    "by_label": {
+      "Wand": 33095,
+      "Boden": 4203,
+      "Decke": 113,
+      "Tür": 14,
+      "Fenster": 6509,
+      "Möbel": 9756
+    }
+  },
+  "archive_sha256": "4f161ba04d81cbe628fc69dac20552749f1b255b0090fe51c766e5d02355937b",
+  "views": 5,
+  "resolution": [
+    320,
+    240
+  ],
+  "indoor_revision": "8078d68a9c75a972131914f6afd0c1723be0da7f",
+  "center_discrepancy_m": [
+    0.0,
+    0.0002220668058810834,
+    0.00024184578604315976,
+    0.0007006765193930445,
+    0.0008258986714807901
+  ],
+  "mono": {
+    "abs_rel": 0.3169005026940288,
+    "rmse_m": 0.5919666692688569,
+    "depth_pixels": 335174,
+    "ignored_depth": 48826
+  },
+  "refined": {
+    "abs_rel": 0.16331443488110578,
+    "rmse_m": 0.4480760563706675,
+    "depth_pixels": 335174,
+    "ignored_depth": 48826
+  }
+}

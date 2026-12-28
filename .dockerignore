@@ -1,0 +1,7 @@
+**
+!README.md
+!pyproject.toml
+!raumspur/
+!raumspur/**
+!weights/
+!weights/roomnet.safetensors
